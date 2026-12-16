@@ -1,6 +1,6 @@
 <!-- Hero Section -->
 <p align="center">
-  <img src="./assets/avatar.gif" alt="Kaushal Joshi" width="128" />
+  <img src="./assets/avatar.gif" alt="Kaushal Joshi" width="260" />
 </p>
 
 <p align="center">
