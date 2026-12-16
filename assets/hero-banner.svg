@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 184" width="100%" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Kaushal Joshi — Senior Full Stack Engineer</title>
+  <desc id="hero-desc">Header banner for Kaushal Joshi, Senior Full Stack Engineer based in Ahmedabad, India with 8+ years of experience across PHP, Laravel, Node.js, TypeScript, React, and AI integrations.</desc>
+  <defs>
+    <radialGradient id="cyan-glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e293b" />
+    </pattern>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="0" y="0" width="960" height="184" rx="14" fill="#0f172a" />
+  <rect x="0" y="0" width="960" height="184" rx="14" fill="url(#dot-grid)" />
+  <rect x="0" y="0" width="960" height="184" rx="14" fill="url(#cyan-glow)" />
+  <rect x="1" y="1" width="958" height="182" rx="13" fill="none" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Top Accent Line -->
+  <rect x="380" y="0" width="200" height="3" rx="1.5" fill="#38bdf8" />
+
+  <!-- Role Eyebrow Pill -->
+  <rect x="255" y="24" width="450" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1" />
+  <text x="480" y="41" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#38bdf8" letter-spacing="1">SENIOR FULL STACK &amp; BACKEND ENGINEER</text>
+
+  <!-- Name -->
+  <text x="480" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">Kaushal Joshi</text>
+
+  <!-- Core Stack Line -->
+  <text x="480" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#cbd5e1">PHP  •  Laravel  •  Node.js / Express  •  TypeScript  •  React / Next.js  •  PostgreSQL &amp; MySQL</text>
+
+  <!-- Bottom Meta Strip -->
+  <line x1="150" y1="142" x2="810" y2="142" stroke="#1e293b" stroke-width="1" />
+  <text x="480" y="164" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94a3b8">
+    <tspan fill="#cbd5e1">Ahmedabad, India</tspan>
+    <tspan fill="#38bdf8">   •   </tspan>
+    <tspan fill="#cbd5e1">8+ Years (2018 – Present)</tspan>
+    <tspan fill="#38bdf8">   •   </tspan>
+    <tspan fill="#cbd5e1">Backend, Full-Stack &amp; AI Systems</tspan>
+  </text>
+</svg>
