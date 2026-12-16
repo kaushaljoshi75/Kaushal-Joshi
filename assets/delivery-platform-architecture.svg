@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 444" width="100%" role="img" aria-labelledby="delivery-title delivery-desc">
+  <title id="delivery-title">B2B Dairy &amp; Pantry Delivery Platform — Modular Monolith Architecture</title>
+  <desc id="delivery-desc">Architecture diagram of the B2B Dairy and Pantry Delivery Platform showing Next.js 16 Storefront and React Vite Admin Console sharing UI and Zod contracts, communicating via REST with an Express TypeScript modular monolith across 16+ domain modules, backed by PostgreSQL with Prisma ORM, Stripe payments, Nodemailer, and PM2/Nginx operations.</desc>
+  <defs>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#34d399" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#f59e0b" />
+    </marker>
+  </defs>
+
+  <!-- Outer Dark-Slate Frame -->
+  <rect x="0" y="0" width="960" height="444" rx="14" fill="#0f172a" />
+  <rect x="1" y="1" width="958" height="442" rx="13" fill="none" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Header -->
+  <circle cx="34" cy="40" r="5" fill="#38bdf8" />
+  <text x="50" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc" letter-spacing="0.4">B2B DAIRY &amp; PANTRY PLATFORM — MODULAR MONOLITH</text>
+
+  <rect x="614" y="25" width="318" height="30" rx="15" fill="#1e293b" stroke="#334155" stroke-width="1" />
+  <text x="773" y="44" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#38bdf8">16+ DOMAIN MODULES  •  PNPM MONOREPO</text>
+
+  <line x1="28" y1="68" x2="932" y2="68" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Column Headers -->
+  <text x="28" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#94a3b8" letter-spacing="1.1">1. FRONTEND APPS &amp; SHARED UI</text>
+  <text x="324" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#94a3b8" letter-spacing="1.1">2. MODULAR MONOLITH API</text>
+  <text x="614" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#94a3b8" letter-spacing="1.1">3. DATA, PAYMENTS &amp; OPS</text>
+
+  <!-- COLUMN 1: Client Applications -->
+  <!-- Card 1A: Storefront -->
+  <rect x="28" y="106" width="230" height="126" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.2" />
+  <rect x="28" y="106" width="4" height="126" rx="2" fill="#38bdf8" />
+  <text x="44" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">B2B Storefront</text>
+  <rect x="44" y="142" width="160" height="20" rx="4" fill="#0f172a" />
+  <text x="124" y="156" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#38bdf8">NEXT.JS 16 • REACT 19</text>
+  <text x="44" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Custom Fruit Box &amp; catalog UI</text>
+  <text x="44" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Recurring subscription scheduling</text>
+  <text x="44" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Stripe &amp; COD checkout + quotes</text>
+
+  <!-- Card 1B: Admin Console -->
+  <rect x="28" y="252" width="230" height="126" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.2" />
+  <rect x="28" y="252" width="4" height="126" rx="2" fill="#38bdf8" />
+  <text x="44" y="278" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Vendor Admin Console</text>
+  <rect x="44" y="288" width="160" height="20" rx="4" fill="#0f172a" />
+  <text x="124" y="302" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#38bdf8">REACT 19 • VITE • TAILWIND</text>
+  <text x="44" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Daily delivery sheets &amp; routes</text>
+  <text x="44" y="346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• TipTap CMS &amp; Recharts analytics</text>
+  <text x="44" y="364" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Order issues, logs &amp; RBAC ops</text>
+
+  <!-- Connectors: Column 1 -> Column 2 -->
+  <path d="M 258 169 L 290 169 L 290 212 L 318 212" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)" />
+  <text x="274" y="159" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94a3b8">REST</text>
+
+  <path d="M 258 315 L 290 315 L 290 272 L 318 272" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)" />
+  <text x="274" y="330" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94a3b8">Admin</text>
+
+  <!-- COLUMN 2: Express + TypeScript API -->
+  <rect x="324" y="106" width="224" height="272" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.6" />
+  <rect x="325" y="107" width="222" height="54" rx="11" fill="#162236" />
+  <text x="436" y="131" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Express.js REST API</text>
+  <text x="436" y="149" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#94a3b8">TypeScript • Service Boundaries</text>
+
+  <!-- Contract Pill -->
+  <rect x="342" y="172" width="188" height="28" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" />
+  <text x="436" y="190" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">Zod Contracts + OpenAPI</text>
+
+  <!-- Core Modules -->
+  <text x="342" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Auth, Users &amp; RBAC permissions</text>
+  <text x="342" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Catalog, Fruit &amp; CMS modules</text>
+  <text x="342" y="268" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Orders, Issues &amp; Subscriptions</text>
+  <text x="342" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Delivery runs &amp; Analytics APIs</text>
+  <text x="342" y="312" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Sharp media &amp; Audit logging</text>
+  <text x="342" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Scheduled node-cron runners</text>
+
+  <rect x="342" y="348" width="188" height="20" rx="4" fill="#0f172a" />
+  <text x="436" y="362" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94a3b8">Swagger UI • Helmet • Rate Limit</text>
+
+  <!-- Connectors: Column 2 <-> Column 3 -->
+  <path d="M 552 148 L 608 148" fill="none" stroke="#34d399" stroke-width="1.8" marker-start="url(#arrow-emerald)" marker-end="url(#arrow-emerald)" />
+  <text x="580" y="138" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94a3b8">ORM</text>
+
+  <path d="M 552 246 L 608 246" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-start="url(#arrow-cyan)" marker-end="url(#arrow-cyan)" />
+  <text x="580" y="236" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94a3b8">Pay</text>
+
+  <path d="M 548 340 L 608 340" fill="none" stroke="#f59e0b" stroke-width="1.8" marker-end="url(#arrow-amber)" />
+  <text x="580" y="330" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94a3b8">Ops</text>
+
+  <!-- COLUMN 3: Data, Payments & Infrastructure -->
+  <!-- Card 3A: PostgreSQL + Prisma -->
+  <rect x="614" y="106" width="318" height="88" rx="10" fill="#1e293b" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.4" />
+  <rect x="614" y="106" width="4" height="88" rx="2" fill="#34d399" />
+  <text x="630" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">PostgreSQL + Prisma ORM</text>
+  <text x="918" y="129" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#34d399">SYSTEM OF RECORD</text>
+  <text x="630" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Isolated module migrations &amp; seeds</text>
+  <text x="630" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Transactional orders &amp; subscriptions</text>
+  <text x="630" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Request/response audit persistence</text>
+
+  <!-- Card 3B: Stripe & Transactional Email -->
+  <rect x="614" y="206" width="318" height="82" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.2" />
+  <rect x="614" y="206" width="4" height="82" rx="2" fill="#38bdf8" />
+  <text x="630" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Stripe &amp; Notifications</text>
+  <text x="918" y="229" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#38bdf8">INTEGRATIONS</text>
+  <text x="630" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Stripe online card payments &amp; COD</text>
+  <text x="630" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Nodemailer order &amp; delivery alerts</text>
+
+  <!-- Card 3C: Deployment & Shared Packages -->
+  <rect x="614" y="300" width="318" height="78" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.2" />
+  <rect x="614" y="300" width="4" height="78" rx="2" fill="#f59e0b" />
+  <text x="630" y="323" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Production Ops &amp; Shared UI</text>
+  <text x="918" y="323" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#f59e0b">RUNTIME</text>
+  <text x="630" y="344" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• PM2 cluster runtime + Nginx proxy</text>
+  <text x="630" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">• Shared UI library &amp; workspace types</text>
+
+  <!-- Footer Flow Summary -->
+  <rect x="28" y="396" width="904" height="30" rx="6" fill="#1e293b" />
+  <text x="480" y="415" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#cbd5e1">
+    <tspan fill="#38bdf8" font-weight="700">FLOW:</tspan>
+    <tspan>  Next.js Storefront &amp; Vite Admin  →  Express Modular API (16+ Modules)  →  Prisma / PostgreSQL + Stripe</tspan>
+  </text>
+</svg>

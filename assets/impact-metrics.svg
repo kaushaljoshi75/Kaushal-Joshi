@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 138" width="100%" role="img" aria-labelledby="kpi-title kpi-desc">
+  <title id="kpi-title">Engineering Impact Metrics</title>
+  <desc id="kpi-desc">Four verified engineering metrics: 8+ Years Experience, 35% Faster SQL Queries, 300+ REST APIs Delivered, and 8+ Production Apps.</desc>
+
+  <!-- Outer Dark-Slate Container -->
+  <rect x="0" y="0" width="960" height="138" rx="14" fill="#0f172a" />
+  <rect x="1" y="1" width="958" height="136" rx="13" fill="none" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Card 1: 8+ Years Experience -->
+  <rect x="16" y="16" width="223" height="106" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.2" />
+  <rect x="36" y="31" width="32" height="3" rx="1.5" fill="#38bdf8" />
+  <text x="36" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#38bdf8">8+ Years</text>
+  <text x="36" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Production Engineering</text>
+  <text x="36" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8">Laravel, Node.js, React &amp; AI</text>
+
+  <!-- Card 2: 35% Faster SQL Queries -->
+  <rect x="251" y="16" width="223" height="106" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.2" />
+  <rect x="271" y="31" width="32" height="3" rx="1.5" fill="#38bdf8" />
+  <text x="271" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#38bdf8">35% Faster</text>
+  <text x="271" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">SQL &amp; Page Retrieval</text>
+  <text x="271" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8">Schema, Indexing &amp; Query Tuning</text>
+
+  <!-- Card 3: 300+ REST APIs Delivered -->
+  <rect x="486" y="16" width="223" height="106" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.2" />
+  <rect x="506" y="31" width="32" height="3" rx="1.5" fill="#38bdf8" />
+  <text x="506" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#38bdf8">300+ APIs</text>
+  <text x="506" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Web &amp; Mobile Backends</text>
+  <text x="506" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8">REST, Auth, Stripe &amp; Webhooks</text>
+
+  <!-- Card 4: 8+ Production Apps -->
+  <rect x="721" y="16" width="223" height="106" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.2" />
+  <rect x="741" y="31" width="32" height="3" rx="1.5" fill="#38bdf8" />
+  <text x="741" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#38bdf8">8+ Apps</text>
+  <text x="741" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Production Platforms</text>
+  <text x="741" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8">Enterprise, LMS &amp; B2B Commerce</text>
+</svg>
