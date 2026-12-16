@@ -1,6 +1,6 @@
 <!-- Hero Section -->
 <p align="center">
-  <img src="https://camo.githubusercontent.com/aed4faad35c88f79f0c315884a5f4e65c01e9a7b4febd6b250c9e169acdce99a/68747470733a2f2f70687973696373677572756b756c2e66696c65732e776f726470726573732e636f6d2f323031392f30322f6368617261637465722d312e676966" alt="Kaushal Joshi" width="128" />
+  <img src="./assets/avatar.gif" alt="Kaushal Joshi" width="128" />
 </p>
 
 <p align="center">
