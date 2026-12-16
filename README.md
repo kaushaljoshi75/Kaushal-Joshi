@@ -8,6 +8,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/kaushaljoshi75">
+    <img src="https://img.shields.io/badge/GitHub-kaushaljoshi75-0f172a?style=flat&labelColor=1e293b&logo=github&logoColor=38bdf8" height="24" alt="GitHub Kaushal Joshi" />
+  </a>
+  &nbsp;
   <a href="https://x.com/kaushaljoshi75">
     <img src="https://img.shields.io/badge/X-@kaushaljoshi75-0f172a?style=flat&labelColor=1e293b&logo=x&logoColor=38bdf8" height="24" alt="X (Twitter) Kaushal Joshi" />
   </a>
