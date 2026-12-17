@@ -13,19 +13,19 @@
 
 <p align="center">
   <a href="https://github.com/kaushaljoshi75">
-    <img src="https://img.shields.io/badge/GitHub-kaushaljoshi75-0f172a?style=flat&labelColor=1e293b&logo=github&logoColor=38bdf8" height="24" alt="GitHub Kaushal Joshi" />
+    <img src="https://img.shields.io/badge/GitHub-kaushaljoshi75-f6f8fa?style=flat&labelColor=ffffff&logo=github&logoColor=0969da" height="24" alt="GitHub Kaushal Joshi" />
   </a>
   &nbsp;
   <a href="https://x.com/kaushaljoshi75">
-    <img src="https://img.shields.io/badge/X-@kaushaljoshi75-0f172a?style=flat&labelColor=1e293b&logo=x&logoColor=38bdf8" height="24" alt="X (Twitter) Kaushal Joshi" />
+    <img src="https://img.shields.io/badge/X-@kaushaljoshi75-f6f8fa?style=flat&labelColor=ffffff&logo=x&logoColor=0969da" height="24" alt="X (Twitter) Kaushal Joshi" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/kaushaljoshi75">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=flat&labelColor=1e293b&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YmRmOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" height="24" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-f6f8fa?style=flat&labelColor=ffffff&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzA5NjlkYSI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" height="24" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://kaushaljoshi.in/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0f172a?style=flat&labelColor=1e293b&logo=vercel&logoColor=38bdf8" height="24" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-kaushaljoshi.in-f6f8fa?style=flat&labelColor=ffffff&logo=vercel&logoColor=0969da" height="24" alt="Portfolio" />
   </a>
 </p>
 
@@ -89,7 +89,7 @@ A full-stack B2B corporate grocery, fresh milk, fruit box, and pantry delivery p
 ## Core Technology Matrix
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,ts,js,react,nextjs,vite,tailwind,postgres,mysql,redis,prisma,docker,aws,nginx,git&perline=9" alt="Core Technology Matrix Icons" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,ts,js,react,nextjs,vite,tailwind,postgres,mysql,redis,prisma,docker,aws,nginx,git&perline=9&theme=light" alt="Core Technology Matrix Icons" />
 </p>
 
 | Domain                  | Production Stack & Capabilities                                                                               |
@@ -99,6 +99,28 @@ A full-stack B2B corporate grocery, fresh milk, fruit box, and pantry delivery p
 | **Data & Performance**  | PostgreSQL, `pgvector`, MySQL, Prisma ORM, Redis, Schema Design, Indexing, SQL Query Tuning, Audit Logging    |
 | **AI & RAG Systems**    | LLM Routing, Hybrid RAG, Embeddings, Semantic Search, Contextual Reranking, Tool Calling, Agent Workflows, MCP |
 | **Cloud, Testing & Ops**| AWS S3, Docker, Nginx, PM2, Stripe, OAuth, `node-cron`, Nodemailer, Sharp, PestPHP, Git, CI/CD                |
+
+---
+
+## GitHub Activity & Contribution Heatmap
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/0969da/kaushaljoshi75" alt="Kaushal Joshi GitHub Commit Heatmap" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kaushaljoshi75&theme=default" alt="Kaushal Joshi GitHub Commit Activity Graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kaushaljoshi75&show_icons=true&bg_color=00000000&title_color=0969da&icon_color=0969da&text_color=1f2328&border_color=d0d7de" alt="Kaushal Joshi GitHub Stats" height="175" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaushaljoshi75&layout=compact&bg_color=00000000&title_color=0969da&text_color=1f2328&border_color=d0d7de" alt="Kaushal Joshi Top Languages" height="175" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kaushaljoshi75&background=00000000&ring=0969da&fire=0969da&currStreakLabel=0969da&sideLabels=1f2328&currStreakNum=1f2328&sideNums=1f2328&dates=57606a&border=d0d7de" alt="Kaushal Joshi GitHub Contribution Streak" height="175" />
+</p>
 
 ---
 
