@@ -138,7 +138,7 @@ A full-stack B2B corporate grocery, fresh milk, fruit box, and pantry delivery p
 ## GitHub Activity & Contribution Heatmap
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/111111/kaushaljoshi75" alt="Kaushal Joshi GitHub Commit Heatmap" width="100%" />
+  <img src="https://ghchart.rshah.org/kaushaljoshi75" alt="Kaushal Joshi GitHub Commit Heatmap" width="100%" />
 </p>
 
 <p align="center">
