@@ -2,115 +2,115 @@
   <title id="kara-title">KARA AI System &amp; RAG Architecture (PERN + Laravel)</title>
   <desc id="kara-desc">Architecture diagram of KARA AI built with PERN (PostgreSQL, Express.js, React.js, Node.js) and Laravel (PHP), showing React.js/TypeScript UI and WhatsApp/Slack webhooks connecting to a Laravel Core API and Express.js/Node.js AI service, backed by LLM routing and tool calling, PostgreSQL pgvector hybrid search, and Redis queues.</desc>
   <defs>
-    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0969da" />
+    <marker id="arrow-black" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#111111" />
     </marker>
   </defs>
 
-  <!-- Outer Clean Frame -->
-  <rect x="1" y="1" width="958" height="442" rx="12" fill="none" stroke="#d0d7de" stroke-width="1.5" />
+  <!-- Outer White Frame -->
+  <rect x="1" y="1" width="958" height="442" rx="12" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.5" />
 
   <!-- Header -->
-  <circle cx="34" cy="40" r="4.5" fill="#0969da" />
-  <text x="48" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1f2328" letter-spacing="0.3">KARA AI — PERN + LARAVEL RAG ARCHITECTURE</text>
+  <circle cx="34" cy="40" r="4.5" fill="#111111" />
+  <text x="48" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#000000" letter-spacing="0.3">KARA AI — PERN + LARAVEL RAG ARCHITECTURE</text>
 
-  <rect x="614" y="25" width="318" height="28" rx="14" fill="none" stroke="#d0d7de" stroke-width="1" />
-  <text x="773" y="43" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#0969da">PERN + LARAVEL  •  COMING SOON</text>
+  <rect x="614" y="25" width="318" height="28" rx="14" fill="#ffffff" stroke="#d4d4d8" stroke-width="1" />
+  <text x="773" y="43" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#111111">PERN + LARAVEL  •  COMING SOON</text>
 
-  <line x1="28" y1="68" x2="932" y2="68" stroke="#d0d7de" stroke-width="1" />
+  <line x1="28" y1="68" x2="932" y2="68" stroke="#e4e4e7" stroke-width="1" />
 
   <!-- Column Headers -->
-  <text x="28" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#57606a" letter-spacing="1">1. INTERFACES &amp; CHANNELS</text>
-  <text x="324" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#57606a" letter-spacing="1">2. LARAVEL + NODE/EXPRESS LAYER</text>
-  <text x="614" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#57606a" letter-spacing="1">3. AI, VECTOR RAG &amp; QUEUES</text>
+  <text x="28" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#52525b" letter-spacing="1">1. INTERFACES &amp; CHANNELS</text>
+  <text x="324" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#52525b" letter-spacing="1">2. LARAVEL + NODE/EXPRESS LAYER</text>
+  <text x="614" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#52525b" letter-spacing="1">3. AI, VECTOR RAG &amp; QUEUES</text>
 
   <!-- COLUMN 1: Clients & Channels -->
-  <rect x="28" y="106" width="230" height="126" rx="10" fill="none" stroke="#d0d7de" stroke-width="1.2" />
-  <rect x="28" y="106" width="4" height="126" rx="2" fill="#0969da" />
-  <text x="44" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">React.js + TypeScript UI</text>
-  <rect x="44" y="142" width="148" height="20" rx="4" fill="none" stroke="#d0d7de" stroke-width="1" />
-  <text x="118" y="156" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#0969da">PERN • WEB &amp; WIDGETS</text>
-  <text x="44" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Visual prompt engineering UI</text>
-  <text x="44" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Real-time model parameter tuning</text>
-  <text x="44" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Embeddable custom web widgets</text>
+  <rect x="28" y="106" width="230" height="126" rx="10" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.2" />
+  <rect x="28" y="106" width="4" height="126" rx="2" fill="#111111" />
+  <text x="44" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#000000">React.js + TypeScript UI</text>
+  <rect x="44" y="142" width="148" height="20" rx="4" fill="#ffffff" stroke="#d4d4d8" stroke-width="1" />
+  <text x="118" y="156" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#111111">PERN • WEB &amp; WIDGETS</text>
+  <text x="44" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Visual prompt engineering UI</text>
+  <text x="44" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Real-time model parameter tuning</text>
+  <text x="44" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Embeddable custom web widgets</text>
 
-  <rect x="28" y="252" width="230" height="126" rx="10" fill="none" stroke="#d0d7de" stroke-width="1.2" />
-  <rect x="28" y="252" width="4" height="126" rx="2" fill="#0969da" />
-  <text x="44" y="278" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">Multi-Channel Webhooks</text>
-  <rect x="44" y="288" width="142" height="20" rx="4" fill="none" stroke="#d0d7de" stroke-width="1" />
-  <text x="115" y="302" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#0969da">INBOUND / OUTBOUND</text>
-  <text x="44" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• WhatsApp webhook channel</text>
-  <text x="44" y="346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Slack webhook channel</text>
-  <text x="44" y="364" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Real-time message routing</text>
+  <rect x="28" y="252" width="230" height="126" rx="10" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.2" />
+  <rect x="28" y="252" width="4" height="126" rx="2" fill="#111111" />
+  <text x="44" y="278" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#000000">Multi-Channel Webhooks</text>
+  <rect x="44" y="288" width="142" height="20" rx="4" fill="#ffffff" stroke="#d4d4d8" stroke-width="1" />
+  <text x="115" y="302" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#111111">INBOUND / OUTBOUND</text>
+  <text x="44" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• WhatsApp webhook channel</text>
+  <text x="44" y="346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Slack webhook channel</text>
+  <text x="44" y="364" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Real-time message routing</text>
 
   <!-- Connectors: Column 1 -> Column 2 -->
-  <path d="M 258 169 L 318 169" fill="none" stroke="#0969da" stroke-width="1.6" marker-end="url(#arrow-blue)" />
-  <text x="288" y="159" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#57606a">REST</text>
+  <path d="M 258 169 L 318 169" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-black)" />
+  <text x="288" y="159" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b">REST</text>
 
-  <path d="M 258 315 L 318 315" fill="none" stroke="#0969da" stroke-width="1.6" marker-end="url(#arrow-blue)" />
-  <text x="288" y="305" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#57606a">Hooks</text>
+  <path d="M 258 315 L 318 315" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-black)" />
+  <text x="288" y="305" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b">Hooks</text>
 
   <!-- COLUMN 2: Dual Backend -->
-  <rect x="324" y="106" width="224" height="122" rx="10" fill="none" stroke="#0969da" stroke-width="1.4" />
-  <rect x="324" y="106" width="4" height="122" rx="2" fill="#0969da" />
-  <text x="340" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2328">Laravel Core API</text>
-  <rect x="340" y="140" width="166" height="20" rx="4" fill="none" stroke="#d0d7de" stroke-width="1" />
-  <text x="423" y="154" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#0969da">PHP • AUTH, TENANTS &amp; JOBS</text>
-  <text x="340" y="179" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Auth, RBAC &amp; workspace APIs</text>
-  <text x="340" y="197" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Webhook ingestion &amp; billing</text>
-  <text x="340" y="215" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Dockerized PHP + queue dispatch</text>
+  <rect x="324" y="106" width="224" height="122" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.3" />
+  <rect x="324" y="106" width="4" height="122" rx="2" fill="#111111" />
+  <text x="340" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#000000">Laravel Core API</text>
+  <rect x="340" y="140" width="166" height="20" rx="4" fill="#ffffff" stroke="#d4d4d8" stroke-width="1" />
+  <text x="423" y="154" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#111111">PHP • AUTH, TENANTS &amp; JOBS</text>
+  <text x="340" y="179" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Auth, RBAC &amp; workspace APIs</text>
+  <text x="340" y="197" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Webhook ingestion &amp; billing</text>
+  <text x="340" y="215" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Dockerized PHP + queue dispatch</text>
 
-  <path d="M 436 232 L 436 250" fill="none" stroke="#0969da" stroke-width="1.5" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)" />
-  <text x="450" y="245" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#57606a">REST Bridge</text>
+  <path d="M 436 232 L 436 250" fill="none" stroke="#111111" stroke-width="1.5" marker-start="url(#arrow-black)" marker-end="url(#arrow-black)" />
+  <text x="450" y="245" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#52525b">REST Bridge</text>
 
-  <rect x="324" y="254" width="224" height="124" rx="10" fill="none" stroke="#0969da" stroke-width="1.4" />
-  <rect x="324" y="254" width="4" height="124" rx="2" fill="#0969da" />
-  <text x="340" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2328">Express.js + Node.js</text>
-  <rect x="340" y="288" width="168" height="20" rx="4" fill="none" stroke="#d0d7de" stroke-width="1" />
-  <text x="424" y="302" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#0969da">PERN • AI &amp; RAG SERVICE</text>
-  <text x="340" y="327" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Prompt &amp; RAG context assembly</text>
-  <text x="340" y="345" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• LLM orchestration &amp; tool calling</text>
-  <text x="340" y="363" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Real-time streaming responses</text>
+  <rect x="324" y="254" width="224" height="124" rx="10" fill="#ffffff" stroke="#111111" stroke-width="1.3" />
+  <rect x="324" y="254" width="4" height="124" rx="2" fill="#111111" />
+  <text x="340" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#000000">Express.js + Node.js</text>
+  <rect x="340" y="288" width="168" height="20" rx="4" fill="#ffffff" stroke="#d4d4d8" stroke-width="1" />
+  <text x="424" y="302" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#111111">PERN • AI &amp; RAG SERVICE</text>
+  <text x="340" y="327" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Prompt &amp; RAG context assembly</text>
+  <text x="340" y="345" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• LLM orchestration &amp; tool calling</text>
+  <text x="340" y="363" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Real-time streaming responses</text>
 
   <!-- Connectors: Column 2 <-> Column 3 -->
-  <path d="M 552 148 L 608 148" fill="none" stroke="#0969da" stroke-width="1.6" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)" />
-  <text x="580" y="138" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#57606a">LLM</text>
+  <path d="M 552 148 L 608 148" fill="none" stroke="#111111" stroke-width="1.5" marker-start="url(#arrow-black)" marker-end="url(#arrow-black)" />
+  <text x="580" y="138" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b">LLM</text>
 
-  <path d="M 552 246 L 608 246" fill="none" stroke="#0969da" stroke-width="1.6" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)" />
-  <text x="580" y="236" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#57606a">RAG</text>
+  <path d="M 552 246 L 608 246" fill="none" stroke="#111111" stroke-width="1.5" marker-start="url(#arrow-black)" marker-end="url(#arrow-black)" />
+  <text x="580" y="236" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b">RAG</text>
 
-  <path d="M 548 340 L 608 340" fill="none" stroke="#0969da" stroke-width="1.6" marker-end="url(#arrow-blue)" />
-  <text x="580" y="330" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#57606a">Jobs</text>
+  <path d="M 548 340 L 608 340" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-black)" />
+  <text x="580" y="330" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#52525b">Jobs</text>
 
   <!-- COLUMN 3: AI & Data Execution -->
-  <rect x="614" y="106" width="318" height="82" rx="10" fill="none" stroke="#d0d7de" stroke-width="1.2" />
-  <rect x="614" y="106" width="4" height="82" rx="2" fill="#0969da" />
-  <text x="630" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">LLM Routing &amp; Tool Calling</text>
-  <text x="918" y="129" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#0969da">AI LAYER</text>
-  <text x="630" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Agent workflows, MCP &amp; tool calling</text>
-  <text x="630" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Grounded answers with source citations</text>
+  <rect x="614" y="106" width="318" height="82" rx="10" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.2" />
+  <rect x="614" y="106" width="4" height="82" rx="2" fill="#111111" />
+  <text x="630" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#000000">LLM Routing &amp; Tool Calling</text>
+  <text x="918" y="129" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#111111">AI LAYER</text>
+  <text x="630" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Agent workflows, MCP &amp; tool calling</text>
+  <text x="630" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Grounded answers with source citations</text>
 
-  <rect x="614" y="201" width="318" height="90" rx="10" fill="none" stroke="#d0d7de" stroke-width="1.2" />
-  <rect x="614" y="201" width="4" height="90" rx="2" fill="#0969da" />
-  <text x="630" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">PostgreSQL + pgvector</text>
-  <text x="918" y="224" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#0969da">PERN • VECTOR RAG</text>
-  <text x="630" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Hybrid vector + keyword search</text>
-  <text x="630" y="263" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Contextual reranking &amp; citations</text>
-  <text x="630" y="281" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Tenant-scoped knowledge index</text>
+  <rect x="614" y="201" width="318" height="90" rx="10" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.2" />
+  <rect x="614" y="201" width="4" height="90" rx="2" fill="#111111" />
+  <text x="630" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#000000">PostgreSQL + pgvector</text>
+  <text x="918" y="224" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#111111">PERN • VECTOR RAG</text>
+  <text x="630" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Hybrid vector + keyword search</text>
+  <text x="630" y="263" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Contextual reranking &amp; citations</text>
+  <text x="630" y="281" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Tenant-scoped knowledge index</text>
 
-  <path d="M 773 304 L 773 295" fill="none" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)" />
+  <path d="M 773 304 L 773 295" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-black)" />
 
-  <rect x="614" y="304" width="318" height="74" rx="10" fill="none" stroke="#d0d7de" stroke-width="1.2" />
-  <rect x="614" y="304" width="4" height="74" rx="2" fill="#0969da" />
-  <text x="630" y="327" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1f2328">Redis Queues &amp; Workers</text>
-  <text x="918" y="327" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#0969da">ASYNC JOBS</text>
-  <text x="630" y="348" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Async embedding &amp; indexing pipeline</text>
-  <text x="630" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">• Background jobs &amp; webhook delivery</text>
+  <rect x="614" y="304" width="318" height="74" rx="10" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.2" />
+  <rect x="614" y="304" width="4" height="74" rx="2" fill="#111111" />
+  <text x="630" y="327" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#000000">Redis Queues &amp; Workers</text>
+  <text x="918" y="327" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#111111">ASYNC JOBS</text>
+  <text x="630" y="348" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Async embedding &amp; indexing pipeline</text>
+  <text x="630" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3f3f46">• Background jobs &amp; webhook delivery</text>
 
   <!-- Footer Flow Summary -->
-  <rect x="28" y="396" width="904" height="30" rx="6" fill="none" stroke="#d0d7de" stroke-width="1" />
-  <text x="480" y="415" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#4b5563">
-    <tspan fill="#0969da" font-weight="700">FLOW:</tspan>
+  <rect x="28" y="396" width="904" height="30" rx="6" fill="#ffffff" stroke="#d4d4d8" stroke-width="1" />
+  <text x="480" y="415" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#3f3f46">
+    <tspan fill="#000000" font-weight="700">FLOW:</tspan>
     <tspan>  React UI / Webhooks  →  Laravel Core  ⇄  Express.js / Node.js AI  →  pgvector + LLM Citations</tspan>
   </text>
 </svg>
