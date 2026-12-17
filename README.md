@@ -102,6 +102,39 @@ A full-stack B2B corporate grocery, fresh milk, fruit box, and pantry delivery p
 
 ---
 
+## Career Progression · 8+ Years (2018 – Present)
+
+| Period              | Role                      | Organization               | Core Focus & Scale                                                        |
+| :------------------ | :------------------------ | :------------------------- | :------------------------------------------------------------------------ |
+| **2023 – Present**  | Senior Backend Engineer   | **IndiaNIC Infotech LTD**  | Enterprise knowledge platform (**1,500+ users**), SQL tuning & AI bridge  |
+| **2020 – 2023**     | PHP / Laravel Developer   | **Crenspire**              | LMS backend architecture (**2,000+ active learners**) & reliability       |
+| **2018 – 2020**     | PHP Developer             | **Webclues**               | **8 web apps** & **300+ REST APIs** for mobile, payments & marketplaces   |
+
+### **IndiaNIC Infotech LTD** — Senior Backend Engineer _(April 2023 – Present)_
+
+- **Enterprise Architecture:** Engineered Knowledge Base and Custom Application modules, REST APIs, and Swagger/Markdown documentation for enterprise knowledge management software serving **1,500+ active business users**.
+- **Database Optimization:** Improved core page retrieval speed by **35%** through targeted SQL query refactoring and relational schema optimization.
+- **Cross-Service AI Integration:** Integrated the core Laravel platform with an external Node.js AI chat service, cutting cross-service latency by **20%**.
+- **Technical Leadership:** Collaborated across Python and Node.js teams and conducted architectural code reviews spanning **React.js** and **Go** microservices.
+
+### **Crenspire** — PHP / Laravel Developer _(October 2020 – March 2023)_
+
+- **Platform Scale:** Architected backend modules and internal RESTful services for a web-based Learning Management System (LMS) supporting **2,000 active learners**.
+- **Query & Runtime Reliability:** Refactored relational tables and introduced targeted indexes to cut average query response times by **30%**, while hardening error handling to lower production runtime errors by **15%**.
+
+### **Webclues** — PHP Developer _(April 2018 – September 2020)_
+
+- **Multi-Product Delivery:** Delivered backend services for **8 Core PHP and Laravel** web applications and designed **300+ REST APIs** powering iOS, Android, and cross-platform mobile apps.
+- **Integrations & Payments:** Implemented authentication, rewards, subscriptions, bookings, and marketplace workflows, including **Stripe** payments and **LinkedIn OAuth**.
+
+---
+
+## Education
+
+**B.E. Computer Science** — Ahmedabad Institute of Technology _(2014 – 2018)_
+
+---
+
 ## GitHub Activity & Contribution Heatmap
 
 <p align="center">
@@ -121,39 +154,6 @@ A full-stack B2B corporate grocery, fresh milk, fruit box, and pantry delivery p
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kaushaljoshi75&background=ffffff&ring=111111&fire=111111&currStreakLabel=000000&sideLabels=111111&currStreakNum=000000&sideNums=000000&dates=444444&border=d4d4d8" alt="Kaushal Joshi GitHub Contribution Streak" height="175" />
 </p>
-
----
-
-## Career Progression · 8+ Years (2018 – Present)
-
-| Period              | Role                      | Organization               | Core Focus & Scale                                                        |
-| :------------------ | :------------------------ | :------------------------- | :------------------------------------------------------------------------ |
-| **2023 – Present**  | Senior Backend Engineer   | **IndiaNIC Infotech LTD**  | Enterprise knowledge platform (**1,500+ users**), SQL tuning & AI bridge  |
-| **2020 – 2023**     | PHP / Laravel Developer   | **Crenspire**              | LMS backend architecture (**2,000+ active learners**) & reliability       |
-| **2018 – 2020**     | PHP Developer             | **Webclues**               | **8 web apps** & **30+ REST APIs** for mobile, payments & marketplaces    |
-
-### **IndiaNIC Infotech LTD** — Senior Backend Engineer _(April 2023 – Present)_
-
-- **Enterprise Architecture:** Engineered Knowledge Base and Custom Application modules, REST APIs, and Swagger/Markdown documentation for enterprise knowledge management software serving **1,500+ active business users**.
-- **Database Optimization:** Improved core page retrieval speed by **35%** through targeted SQL query refactoring and relational schema optimization.
-- **Cross-Service AI Integration:** Integrated the core Laravel platform with an external Node.js AI chat service, cutting cross-service latency by **20%**.
-- **Technical Leadership:** Collaborated across Python and Node.js teams and conducted architectural code reviews spanning **React.js** and **Go** microservices.
-
-### **Crenspire** — PHP / Laravel Developer _(October 2020 – March 2023)_
-
-- **Platform Scale:** Architected backend modules and internal RESTful services for a web-based Learning Management System (LMS) supporting **2,000 active learners**.
-- **Query & Runtime Reliability:** Refactored relational tables and introduced targeted indexes to cut average query response times by **30%**, while hardening error handling to lower production runtime errors by **15%**.
-
-### **Webclues** — PHP Developer _(April 2018 – September 2020)_
-
-- **Multi-Product Delivery:** Delivered backend services for **8 Core PHP and Laravel** web applications and designed **30+ REST APIs** powering iOS, Android, and cross-platform mobile apps.
-- **Integrations & Payments:** Implemented authentication, rewards, subscriptions, bookings, and marketplace workflows, including **Stripe** payments and **LinkedIn OAuth**.
-
----
-
-## Education
-
-**B.E. Computer Science** — Ahmedabad Institute of Technology _(2014 – 2018)_
 
 <!-- Support / Ko-fi section temporarily commented out (re-enable once Ko-fi URL and KARA AI are live)
 If you find my open-source work or Laravel tools helpful and would like to support ongoing development, you can contribute by buying me a coffee.
