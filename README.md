@@ -67,7 +67,24 @@ A full-stack B2B corporate grocery, fresh milk, fruit box, and pantry delivery p
 
 <br />
 
-### 02 · KARA AI — Multi-Channel RAG & Agent Platform _(Coming Soon)_
+### 02 · [TokenGuard](https://github.com/kaushaljoshi75/tokenguard) — Distributed API Rate Limiter (Open Source, `v1.0.0`)
+
+A production-grade distributed API rate limiter featuring a framework-agnostic **SOLID** core engine (`RateLimiterEngine`) with drop-in adapters for **Fastify 5** and **Express 5**, backed by **Redis 7** and an atomic **Lua Token Bucket**.
+
+<p align="center">
+  <img src="./assets/tokenguard-architecture.svg" alt="TokenGuard Distributed Rate Limiter Architecture" width="100%" />
+</p>
+
+| Dimension        | Architecture & Measured Benchmarks                                                                                                                         |
+| :--------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Stack**        | TypeScript 5.7, Node.js 22, Fastify 5, Express 5, Redis 7 (`ioredis`), Atomic Lua (`EVALSHA`), Docker Compose, Nginx                                       |
+| **Architecture** | SOLID `RateLimiterEngine` + `IRateLimiterRegistry` (`TokenBucket`, `SlidingWindow`, `Naive`), `5 ms` fail-fast circuit breaker, `fail-open`/`fail-closed`  |
+| **Throughput**   | **15,625.4 req/s** (Fastify, **0.3575 ms p99** limiter overhead) across **1,000,000 requests** with **0** bypasses; **9,771.2 req/s** (Express, `0.7786 ms p99`) |
+| **Memory & Ops** | **3.89x lower Redis memory** (`104 B/key` `HASH` vs `296 B/key` `ZSET`, saving **198.31 MiB** for 1M users); `NOSCRIPT` self-healing & chaos-verified      |
+
+<br />
+
+### 03 · KARA AI — Multi-Channel RAG & Agent Platform _(Coming Soon)_
 
 > **Coming Soon:** Currently in active development using **PERN** (PostgreSQL, Express.js, React.js, Node.js) + **Laravel** — full architecture diagram and release details launching soon.
 
@@ -94,11 +111,11 @@ A full-stack B2B corporate grocery, fresh milk, fruit box, and pantry delivery p
 
 | Domain                  | Production Stack & Capabilities                                                                               |
 | :---------------------- | :------------------------------------------------------------------------------------------------------------ |
-| **Backend & APIs**      | PHP, Laravel, Node.js, Express.js, TypeScript, Modular Monoliths, REST APIs, Zod, OpenAPI/Swagger, Queues     |
-| **Frontend & UI**       | Next.js, React, Vite, TypeScript, Tailwind CSS, Zustand, TanStack Query, React Hook Form, TipTap, Recharts    |
-| **Data & Performance**  | PostgreSQL, `pgvector`, MySQL, Prisma ORM, Redis, Schema Design, Indexing, SQL Query Tuning, Audit Logging    |
-| **AI & RAG Systems**    | LLM Routing, Hybrid RAG, Embeddings, Semantic Search, Contextual Reranking, Tool Calling, Agent Workflows, MCP |
-| **Cloud, Testing & Ops**| AWS S3, Docker, Nginx, PM2, Stripe, OAuth, `node-cron`, Nodemailer, Sharp, PestPHP, Git, CI/CD                |
+| **Backend & APIs**      | PHP, Laravel, Node.js, Fastify, Express.js, TypeScript, Modular Monoliths, REST APIs, Zod, OpenAPI/Swagger, Queues     |
+| **Frontend & UI**       | Next.js, React, Vite, TypeScript, Tailwind CSS, Zustand, TanStack Query, React Hook Form, TipTap, Recharts             |
+| **Data & Performance**  | PostgreSQL, `pgvector`, MySQL, Prisma ORM, Redis, Redis Lua (`EVALSHA`), Schema Design, Indexing, SQL Query Tuning     |
+| **AI & RAG Systems**    | LLM Routing, Hybrid RAG, Embeddings, Semantic Search, Contextual Reranking, Tool Calling, Agent Workflows, MCP         |
+| **Cloud, Testing & Ops**| AWS S3, Docker, Nginx, PM2, Stripe, OAuth, Circuit Breakers, `node-cron`, Nodemailer, Sharp, PestPHP, `node:test`, Git |
 
 ---
 
@@ -138,21 +155,21 @@ A full-stack B2B corporate grocery, fresh milk, fruit box, and pantry delivery p
 ## GitHub Activity & Contribution Heatmap
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/kaushaljoshi75" alt="Kaushal Joshi GitHub Commit Heatmap" width="100%" />
+  <img src="https://ghchart.rshah.org/kaushaljoshi75?20261217" alt="Kaushal Joshi GitHub Commit Heatmap" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kaushaljoshi75&theme=graywhite" alt="Kaushal Joshi GitHub Commit Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kaushaljoshi75&theme=graywhite&v=20261217" alt="Kaushal Joshi GitHub Commit Activity Graph" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaushaljoshi75&show_icons=true&bg_color=ffffff&title_color=000000&icon_color=000000&text_color=111111&border_color=d4d4d8" alt="Kaushal Joshi GitHub Stats" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kaushaljoshi75&show_icons=true&include_all_commits=true&count_private=true&cache_seconds=1800&bg_color=ffffff&title_color=000000&icon_color=000000&text_color=111111&border_color=d4d4d8" alt="Kaushal Joshi GitHub Stats" height="175" />
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaushaljoshi75&layout=compact&bg_color=ffffff&title_color=000000&text_color=111111&border_color=d4d4d8" alt="Kaushal Joshi Top Languages" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaushaljoshi75&layout=compact&langs_count=8&cache_seconds=1800&bg_color=ffffff&title_color=000000&text_color=111111&border_color=d4d4d8" alt="Kaushal Joshi Top Languages" height="175" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kaushaljoshi75&background=ffffff&ring=111111&fire=111111&currStreakLabel=000000&sideLabels=111111&currStreakNum=000000&sideNums=000000&dates=444444&border=d4d4d8" alt="Kaushal Joshi GitHub Contribution Streak" height="175" />
+  <img src="https://streak-stats.demolab.com?user=kaushaljoshi75&cache_seconds=1800&background=ffffff&ring=111111&fire=111111&currStreakLabel=000000&sideLabels=111111&currStreakNum=000000&sideNums=000000&dates=444444&border=d4d4d8" alt="Kaushal Joshi GitHub Contribution Streak" height="175" />
 </p>
 
 <!-- Support / Ko-fi section temporarily commented out (re-enable once Ko-fi URL and KARA AI are live)
