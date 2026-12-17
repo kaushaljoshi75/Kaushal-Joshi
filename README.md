@@ -3,8 +3,12 @@
   <img src="./assets/avatar.gif" alt="Kaushal Joshi" width="260" />
 </p>
 
+<h1 align="center">Kaushal Joshi</h1>
+
 <p align="center">
-  <img src="./assets/hero-banner.svg" alt="Kaushal Joshi — Senior Full Stack & Backend Engineer" width="100%" />
+  <strong>Senior Full Stack &amp; Backend Engineer</strong><br />
+  PHP &bull; Laravel &bull; Node.js / Express &bull; TypeScript &bull; React / Next.js &bull; PostgreSQL &amp; MySQL<br />
+  <sub>Ahmedabad, India &bull; 8+ Years (2018 – Present) &bull; Backend, Full-Stack &amp; AI Systems</sub>
 </p>
 
 <p align="center">
